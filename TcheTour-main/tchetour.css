@@ -1,0 +1,235 @@
+
+:root {
+  --azul: #0047ab;
+  --laranja: #f9a825;
+  --laranja-escuro: #f57c00;
+  --branco: #fff;
+  --cinza: #f2f2f2;
+  --texto: #333;
+  --bege1: #f0ede2;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: var(--cinza);
+  color: var(--texto);
+}
+
+/* ======== Navbar ======== */
+.navbar {
+  background: var(--azul);
+  color: var(--branco);
+  padding: 2rem 0;
+}
+
+.navbar .container {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar .logo {
+  font-size: 2.3rem;
+  font-weight: 700;
+}
+
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 1rem;
+  display: flex;
+  gap: 1.6rem;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--branco);
+  font-weight: 500;
+  transition: 0.6s;
+  margin-left: 3px;
+}
+
+.navbar a:hover {
+  color: var(--laranja);
+}
+
+/* ======== Mapa ======== */
+#map {
+  flex: 1;
+  width: 100%;
+}
+
+.footermapa {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #0f172a;
+  color: #fff;
+  padding: 12px 16px;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+}
+
+.info {
+  position: absolute;
+  left: 16px;
+  bottom: 80px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 8px 12px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  font-size: 14px;
+}
+
+.hidden {
+  display: none;
+}
+
+
+.mapa-bg {
+  min-height: 270px;
+  display: flex;
+  justify-content:center;
+  position: relative;
+  align-items: center;
+}
+
+.mapa-card {
+  background: var(--branco);
+  border-radius: 5px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  width: 300px;
+  height: 500px;
+  text-align: center;
+  padding: 0.7rem;
+  align-items: center;
+  margin-left: 450px;
+
+}
+
+.mapa-card img {
+  width: 100%;
+  border-radius: 5px;
+  margin-bottom: 0.5rem;
+}
+.mapa-card h2 {
+  margin: 0.3rem 0;
+  color: var(--texto);
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.mapa-card p {
+  font-size: 15px;
+  color: #1f1e1e;
+  margin-bottom: 0.2rem;
+  text-align: center;
+}
+
+.mapa-card button {
+  background: var(--laranja-escuro);
+  color: var(--branco);
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+  width: 200px;
+}
+
+.mapa-card button:hover {
+  background: var(--laranja);
+}
+
+/* ======== Pontos Turísticos ======== */
+.pontos {
+  background: var(--bege1);
+  color: var(--texto);
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.pontos h2 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2.0rem;
+  max-width: 990px; 
+  margin: 0 auto;
+}
+
+button{
+  border: none;
+}
+
+.ponto {
+  background: var(--branco);
+  border-radius: 5px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.ponto:hover {
+  transform: translateY(-5px);
+}
+
+.ponto img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.ponto h3 {
+  margin: 0;
+  text-align: center;
+  padding: 0.8rem;
+  font-size: 1rem;
+  color: var(--texto);
+  font-weight: 600;
+}
+
+/* ======== Rodapé ======== */
+footer {
+  background: var(--azul);
+  color: var(--branco);
+  text-align: center;
+  padding: 0rem 0;
+  font-size: 0.9rem;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem; /* aumenta um pouco a separação */
+  width: 100%;
+}
+
+footer img {
+  width: 160px; /* imagem um pouco maior */
+  margin-right: 100px; 
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+footer p {
+  max-width: 600px; 
+  text-align: center;
+   margin-top: 30px;
+  margin-bottom: 30px;
+}

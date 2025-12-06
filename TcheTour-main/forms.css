@@ -1,0 +1,158 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Container do formulário - centralizado e com aparência de modal */
+.form-container {
+    position: relative;
+    background-color: #F8FAFC;
+    padding: 30px;
+    margin: 50px auto;
+    border-radius: 12px;
+    max-width: 500px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Botão X de fechar */
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 28px;
+    font-weight: bold;
+    color: #888;
+    cursor: pointer;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.2s;
+}
+
+.close-btn:hover {
+    background-color: #f1f1f1;
+    color: #333;
+}
+
+/* Estilos do formulário */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input {
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button[type="submit"], #not {
+    margin-top: 20px;
+    padding: 12px;
+    background: linear-gradient(135deg, #6366F1, #8B5CF6);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+button[type="submit"]:hover, #not:hover {
+    background: #5a54e0;
+}
+
+#not {
+    background: rgb(122, 199, 199);
+}
+
+#not:hover {
+    background: rgb(100, 180, 180);
+}
+.form-container {
+    display: none;
+}
+/* BACKDROP */
+.form-backdrop {
+  display: none; /* começa oculto */
+  position: fixed;
+  inset: 0;               /* top:0; right:0; bottom:0; left:0; */
+  background: rgba(0,0,0,0.45); /* cor semi-transparente por trás */
+  z-index: 1000;         /* atrás do modal, acima do resto da página */
+  transition: opacity 0.25s ease;
+  opacity: 0;
+}
+
+/* CONTAINER MODAL */
+.form-container {
+  display: none;         /* começa oculto */
+  position: fixed;       /* fica sobre o conteúdo */
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) scale(0.98);
+  width: 90%;
+  max-width: 520px;
+  background-color: #F8FAFC;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+  z-index: 1010;         /* acima do backdrop */
+  transition: transform 0.28s ease, opacity 0.28s ease;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Estado visível (classe .show) */
+.form-backdrop.show {
+  display: block;
+  opacity: 1;
+}
+
+.form-container.show {
+  display: block;
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+  pointer-events: auto;
+}
+
+/* Ajustes do botão fechar (mantém sua aparência) */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 28px;
+  font-weight: bold;
+  color: #888;
+  cursor: pointer;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.2s;
+}
+
+/* Se quiser que o modal ocupe menos espaço em telas pequenas */
+@media (max-width: 420px) {
+  .form-container {
+    padding: 20px;
+    width: calc(100% - 32px);
+  }
+}

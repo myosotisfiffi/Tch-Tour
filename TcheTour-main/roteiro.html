@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TcheTour — Pontos Turísticos de Porto Alegre</title>
+  <link rel="stylesheet" href="roteiro.css" />
+   <link rel="icon" href="icon2.png" type="image/png">
+</head>
+  <header class="navbar">
+    <div class="container">
+      <h1 class="logo">TchêTour</h1>
+      <nav>
+        <ul>
+          <li><a href="tchetour.html">Início</a></li>
+          <li><a href="#footer">Sobre</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+<body>
+<h1>Roteiro de Pontos Turísticos</h1>
+
+<div class="container">
+
+    <!-- LISTA DE PONTOS TURÍSTICOS -->
+    <div class="box">
+        <h2>Pontos Turísticos</h2>
+        <button onclick="mostrarRoteiro('Usina do Gasômetro')">Usina do Gasômetro</button>
+        <button onclick="mostrarRoteiro('Parque da Redenção')">Parque da Redenção</button>
+        <button onclick="mostrarRoteiro('Mercado Público')">Mercado Público</button>
+        <button onclick="mostrarRoteiro('Casa de Cultura Mário Quintana')">Casa de Cultura Mário Quintana</button>
+        <button onclick="mostrarRoteiro('Orla do Guaíba')">Orla do Guaíba</button>
+        <button onclick="mostrarRoteiro('Theatro São Pedro')">Theatro São Pedro</button>
+        <button onclick="mostrarRoteiro('Fundação Iberê Camargo')">Fundação Iberê Camargo</button>
+    </div>
+
+    <!-- ROTEIRO -->
+    <div class="box" id="roteiroBox">
+        <h2>Roteiro Selecionado</h2>
+        <p>Escolha um ponto turístico para ver o roteiro.</p>
+    </div>
+
+</div>
+  </main>
+  <script src="roteiro.js"></script>
+<footer id="footer">
+    <div class="footer">
+    <img id="icon" src="icon2.png" alt="">
+    <p>Nosso grupo é constituido por três jovens estudantes de ensino médio técnico Senac, tivemos como objetivo iniciar um projeto para auxiliar moradores e visitantes da cidade a conhecer seus pontos turísticos e culturais de forma leve e acessível, por meio de roteiros personalizados e indicações de passeios que valorizam a diversidade e a riqueza local.</p>
+    </div>
+  </footer>
+</body>
+</html>
